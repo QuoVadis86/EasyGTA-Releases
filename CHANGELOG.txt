@@ -1,3 +1,8 @@
+v1.5.0
+feat(ui): add feedback link to settings page
+build: strip PDB in Release builds to reduce exe size
+fix: add delay between special weapon key and slot key
+
 v1.4.1
 fix: vertically center status label in Suspend row
 
