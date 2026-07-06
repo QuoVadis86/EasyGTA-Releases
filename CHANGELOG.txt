@@ -1,0 +1,2 @@
+v1.4.1
+fix: vertically center status label in Suspend row
