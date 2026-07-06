@@ -1,22 +1,25 @@
 v1.5.0
 feat(ui): add feedback link to settings page
-build: strip PDB in Release builds to reduce exe size
-fix: add delay between special weapon key and slot key
+
+v1.5.0
+feat(ui): add feedback link to setting s page
+build: strip PDB in Release builds to  reduce exe size
+fix: add delay between specia l weapon key and slot key
 
 v1.4.1
-fix: vertically center status label in Suspend row
+fix: vertic ally center status label in Suspend row
 
-v1.4.0
-fix: solo session cannot be cancelled manually, only auto-recover
+v1.4 .0
+fix: solo session cannot be cancelled manu ally, only auto-recover
 
 v1.3.0
-feat(ui): update button shows directly when new version available
+feat(ui): upd ate button shows directly when new version av ailable
 
 v1.2.0
-refactor: replace API update check with raw.githubusercontent.com version file
+refactor: replace API update  check with raw.githubusercontent.com version  file
 
 v1.1.0
-feat: auto-check update on startup with nav red dot indicator
+feat: auto-check update on start up with nav red dot indicator
 
 v1.0.0
-feat: add auto-update via GitHub Releases
+feat: a dd auto-update via GitHub Releases 
