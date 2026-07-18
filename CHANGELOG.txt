@@ -1,25 +1,40 @@
-v1.5.0
-feat(ui): add feedback link to settings page
+v1.6.0
+perf: single LockBits extraction, early termination, Step=6 stability fix
+
+- Merge 9 LockBits calls into 1 via ExtractGrayFromLocked
+
+- Early termination: skip templates with localBest > 0.97
+
+- Step=6 for best accuracy (avoids step=7/8 false negatives)
+
+- Bilinear interpolation replaces nearest-neighbor (fixes 44% failure rate)
+
+Ultraworked with Sisyphus
+
+Co-authored-by: Sisyphus <clio-agent@sisyphuslabs.ai>
 
 v1.5.0
 feat(ui): add feedback link to setting s page
-build: strip PDB in Release builds to  reduce exe size
-fix: add delay between specia l weapon key and slot key
+
+v1.5.0
+feat(ui): add feedback link to  setting s page
+build: strip PDB in Release b uilds to  reduce exe size
+fix: add delay betw een specia l weapon key and slot key
 
 v1.4.1
-fix: vertic ally center status label in Suspend row
+ fix: vertic ally center status label in Suspe nd row
 
 v1.4 .0
-fix: solo session cannot be cancelled manu ally, only auto-recover
+fix: solo session cannot be c ancelled manu ally, only auto-recover
 
-v1.3.0
-feat(ui): upd ate button shows directly when new version av ailable
+v1.3.0 
+feat(ui): upd ate button shows directly when  new version av ailable
 
 v1.2.0
-refactor: replace API update  check with raw.githubusercontent.com version  file
+refactor: rep lace API update  check with raw.githubusercon tent.com version  file
 
 v1.1.0
-feat: auto-check update on start up with nav red dot indicator
+feat: auto-che ck update on start up with nav red dot indica tor
 
 v1.0.0
-feat: a dd auto-update via GitHub Releases 
+feat: a dd auto-update via GitHub  Releases  
