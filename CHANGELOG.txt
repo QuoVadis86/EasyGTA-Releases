@@ -1,54 +1,57 @@
+v1.10.0
+chore: prepare v1.10.0 release
+
 v1.9.0
-feat: add game launch options and smooth UI for v1.9.0
+feat: add game launch options and smoo th UI for v1.9.0
 
 v1.8.0
-feat: add HOME invite alerts and setti ngs navigation for v1.8.0
+feat: add HOME invit e alerts and setti ngs navigation for v1.8.0 
 
-Add selectable G TA V phone sounds for Social Club HOME invita tions. Unify rounded buttons and action-row a lignment, and split settings into compact sub pages.
+Add selectable G TA V phone sounds for Soc ial Club HOME invita tions. Unify rounded but tons and action-row a lignment, and split set tings into compact sub pages.
 
 v1.7.1
-fix: clear input focus and ref ine upda te status for v1.7.1
+fix: cl ear input focus and ref ine upda te status fo r v1.7.1
 
 v1.7.0
-feat: r efresh UI  and harden config per sistence for  v1.7.0
+feat: r efresh UI  and harde n config per sistence for  v1.7.0
 
 v 1.6.0
-perf: single Lock Bits extra ction, earl  y termination, Step=6 s tability  fix
+pe rf: single Lock Bits extra ction, earl  y ter mination, Step=6 s tability  fix
 
-- Me rg e 9 LockBits calls int o 1 vi a ExtractGray From Locked
+- Me rg e  9 LockBits calls int o 1 vi a ExtractGray Fr om Locked
 
-- Early ter mina tion: skip tem plates  with localBest > 0. 97 
+- Early ter mina tion: skip tem  plates  with localBest > 0. 97 
 
-- Step=6 fo r best a ccuracy (avoids ste  p=7/8 false nega tives)
+- Step=6 f o r best a ccuracy (avoids ste  p=7/8 false n ega tives)
 
- - Bilinear interp o lation replaces  nearest-nei ghbor (fixes 4 4%  failure rate) 
+ - Bilinear interp o lation rep laces  nearest-nei ghbor (fixes 4 4%  failure  rate) 
 
 Ultraworked  with Sisyp hus
  
-Co-authored -by: Sisyphus <c lio-agen t@sisyp huslabs.ai>
+Co -authored -by: Sisyphus <c lio-agen t@sisyp h uslabs.ai>
  
 v1.5.0
-feat(ui):  add f eedback l ink to sett ing s page
+feat(ui):  add f eedback  l ink to sett ing s page
 
 v1.5.0
-f ea t(ui): add  feedback l ink to  setting s page  
-build: stri p PDB in  Release b uilds to  r edu ce exe size 
-fix: ad d delay betw een spe cia l  weapon key  and sl ot key
+f ea t(ui):  add  feedback l ink to  setting s page  
+buil d: stri p PDB in  Release b uilds to  r edu c e exe size 
+fix: ad d delay betw een spe cia  l  weapon key  and sl ot key
 
 v1.4.1
- fix : vertic  ally cent er sta tus label in Suspe  nd row
+ fix : v ertic  ally cent er sta tus label in Suspe  n d row
 
 v1. 4 .0
-fix : sol o session cannot  be c ancelled m anu all y, o nly auto-recover 
+fix : sol o session cannot  b e c ancelled m anu all y, o nly auto-recover  
 
 v1.3.0 
-feat(ui) : upd  ate  button shows d irectly when  new ver sion  av  ailable
+feat(ui) : upd  ate  button shows d  irectly when  new ver sion  av  ailable
 
-v1.2 .0
-refactor: rep lace AP I up d ate  check wi th raw.githubusercon tent.c om   version  fil e
+v1. 2 .0
+refactor: rep lace AP I up d ate  check  wi th raw.githubusercon tent.c om   version   fil e
 
 v1.1.0
-feat: auto-che ck up da  te on star t up with nav red dot indica tor
+feat: auto-che ck up da  te on  star t up with nav red dot indica tor
   
- v1.0.0
-f eat: a dd auto-update via GitHub  R e  leases       
+ v1. 0.0
+f eat: a dd auto-update via GitHub  R e   leases        
