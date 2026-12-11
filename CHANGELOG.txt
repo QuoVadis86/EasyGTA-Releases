@@ -1,3 +1,8 @@
+v1.10.5
+feat: 优化计时器布局与主题选择器，发布 v1.10.5
+
+计时器新增大小与屏幕位置滑块、独立布局和临时预览。颜色及字体选择器改用主题样式，并提供实时预览。
+
 v1.10.4
 fix: inset dropdown and tray menu highlights for v1.10.4
 
