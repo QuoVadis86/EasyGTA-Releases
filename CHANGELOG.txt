@@ -1,3 +1,6 @@
+v1.10.4
+fix: inset dropdown and tray menu highlights for v1.10.4
+
 v1.10.3
 feat: refine timers and interface for v1.10.3
 
