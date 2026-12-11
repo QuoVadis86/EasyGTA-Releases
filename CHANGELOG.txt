@@ -1,3 +1,6 @@
+v1.10.3
+feat: refine timers and interface for v1.10.3
+
 v1.10.2
 
 - 侧边栏折叠按钮移到页面标题左侧，折叠时保持窗口大小不变，并调整内容布局。
