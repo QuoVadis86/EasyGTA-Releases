@@ -1,0 +1,2 @@
+• Fixed missed updates when a proxy returns a cached `version.txt`. The app compares available sources and uses the newest version number.
+• Includes this release series' local playlists, fullscreen timer and crosshair, icon and sound preview improvements. Notes for all four languages live in the public repository, and update requests prefer proxy addresses.
