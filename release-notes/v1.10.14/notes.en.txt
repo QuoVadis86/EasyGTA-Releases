@@ -1,0 +1,3 @@
+• Improved main-window dragging by pausing the global mouse hook during the native move loop and restoring it afterward.
+• Prevented the hook watchdog from treating this planned pause as a failure, and released held mouse hotkeys before dragging to avoid missed button-up events.
+• Added detailed WinDivert errors when Network Lock or game suspension fails to start, making permission and driver issues easier to diagnose.
