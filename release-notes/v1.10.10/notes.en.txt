@@ -1,0 +1,6 @@
+What's new
+• Release notes now follow the app's display language: Chinese, English, Japanese, or Korean.
+• Choose the app's interface font in Appearance settings.
+• Fixed in-page tab text shrinking when selected.
+• An update indicator now guides you from Settings to About when a new version is available.
+• Added the author's Bilibili profile to About.
