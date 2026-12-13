@@ -1,0 +1,2 @@
+• Release notes are now stored by version and language in the public repository. The app reads the matching text file directly instead of using Release assets. Version checks, notes, and executable downloads use proxy addresses first and try other sources if needed.
+• This release also includes the previous version's local playlists, fullscreen timer and crosshair overlays, icon sizing fixes, and responsive sound previews.
