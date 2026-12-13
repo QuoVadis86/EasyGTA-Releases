@@ -1,0 +1,5 @@
+• Game Settings now groups Basic Settings and Self Radio. Create local playlists, add songs, and switch the playlist used by the game. Identical audio files are skipped on import.
+• Floating timers and crosshairs can appear over the game in fullscreen through RTSS.
+• Hotkey and HOME invitation sound previews now play in the background, keeping the interface responsive to repeated clicks.
+• Standardized icon proportions across settings rows, cards, and navigation; fixed oversized icons and clipped feedback text.
+• About now has a separate GitHub link, clearer author information, and a better aligned feedback link.
