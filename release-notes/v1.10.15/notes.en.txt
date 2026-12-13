@@ -1,0 +1,5 @@
+• Added five crosshair styles with size, color, and position controls, plus center and auto-center actions.
+• Timer and crosshair overlays now use transparent rendering to reduce background obstruction.
+• Added a custom-drawn scrollbar to main pages and improved the Game Settings footer layout.
+• Fixed MP3 sound previews and rapid repeated playback; HOME invite sounds are prepared after startup.
+• Added input and window-drag latency logs to help diagnose stutters.
