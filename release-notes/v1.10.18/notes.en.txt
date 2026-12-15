@@ -1,0 +1,2 @@
+• Replaced native scrollbars in update prompts, sidebar navigation, the font picker, and radio lists with theme-matched scrollbars.
+• Preserved mouse wheel, dragging, and keyboard scrolling; release notes remain selectable and copyable.
