@@ -1,0 +1,2 @@
+• Timers and the crosshair now use native overlay windows in GTA V Enhanced; GTA V Legacy continues to use RTSS in fullscreen.
+• Switching between editions automatically changes the overlay presentation, so the Enhanced timer is no longer hidden by the RTSS path.
