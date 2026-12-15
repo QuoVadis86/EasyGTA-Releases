@@ -1,0 +1,3 @@
+• Optimized startup so switching menus immediately after launch no longer stutters.
+• Deferred update checks, sound preloading, mouse hook installation, and virtual gamepad initialization to keep launch-time UI responsive.
+• Reduced page construction, icon caching, and font-measurement overhead for smoother tab and settings switching.
