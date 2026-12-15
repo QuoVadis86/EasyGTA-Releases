@@ -1,0 +1,3 @@
+• Reduced the application size by about 20% through code and resource packaging optimization; the single EXE needs no extra DLLs.
+• Moved translations to a header-driven compressed TSV resource so new languages can be added without code changes.
+• Fixed virtual gamepad connection handling and preloaded it in the background after startup to avoid game stuttering on first Turbo/AFK use.
