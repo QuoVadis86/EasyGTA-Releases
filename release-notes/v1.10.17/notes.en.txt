@@ -1,0 +1,3 @@
+• Added hotkey passthrough: global hotkeys from other apps (such as NetEase Cloud Music, QQ, and QQ Music) now keep working while legacy GTA V is in the foreground; toggle it in Settings → Keys & Feedback.
+• Improved UI rendering and page switching performance, reducing flicker, tearing, and redundant repainting for smoother transitions.
+• Changed the Hotkey Sound description to a hint icon and adjusted control widths to prevent clipped or overlapping text.
