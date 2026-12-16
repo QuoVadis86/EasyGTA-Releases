@@ -1,0 +1,3 @@
+• Further simplified source structure and layout, reducing production source lines by about 30% and the single-file EXE size by about 5%.
+• Added pre-pack assembly metadata optimization and tuned LZMA compression while preserving public APIs, configuration reflection, JSON serialization and native-call behavior.
+• Merged duplicated overlay logic and moved the launcher-only LZMA decompressor out of the main assembly; all isolated Full and Lite tests pass.
