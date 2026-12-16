@@ -1,0 +1,3 @@
+• Fixed the MissingFieldException ("field _items not found") at startup in v1.10.23 caused by the packaging optimizer renaming generic members.
+• The packaging optimizer now preserves member names on generic types and generic methods while keeping the existing source and compression optimizations.
+• All isolated Full and Lite tests pass, and the repackaged release starts normally.
