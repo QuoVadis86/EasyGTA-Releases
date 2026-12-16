@@ -1,0 +1,3 @@
+• Significantly simplified the source code and program structure, reducing source lines by about 27% and the single-file release EXE size by about 47%.
+• Improved embedded resource compression and single-file packaging; both Full and Lite remain single-file apps requiring no extra DLLs.
+• Virtual gamepad driver initialization now completes before pages and the main window are created, preventing tearing when switching menus while the driver is loading.
