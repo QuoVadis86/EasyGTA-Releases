@@ -1,0 +1,3 @@
+• Fixed visual tearing when switching pages or expanding and collapsing timers. Smoothed transitions for the sidebar, tabs, switches and buttons.
+• Improved Chinese, English, Japanese and Korean layouts to keep menu and control labels readable when changing languages or fonts.
+• Fixed flickering tooltips that could steal focus and an error that could occur when switching fonts in the timer font picker.
