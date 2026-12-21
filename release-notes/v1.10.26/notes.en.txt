@@ -1,0 +1,3 @@
+• Fixed a brief flash of blank background as tooltips faded in.
+• Action icons now show status badges. Hover over an icon for details. The network lock status now changes only after the operation succeeds.
+• The timer lock button now uses the theme color when locked. Switches and sliders keep their standard appearance. You can still start or stop a locked timer and show or hide its overlay.
