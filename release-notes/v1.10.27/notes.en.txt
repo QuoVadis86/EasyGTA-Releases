@@ -1,0 +1,3 @@
+• Reduced the size of the Lite executable and memory usage during startup.
+• Hidden timers keep counting without redrawing. The readout updates as soon as the timer is shown again.
+• Overlay rendering and control animations now reuse buffers to reduce repeated work and memory allocations.
