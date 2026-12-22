@@ -1,0 +1,4 @@
+• Select the avatar at the bottom of the sidebar to open Profile. EasyGTA shows the last Rockstar nickname found on this PC and matches an avatar from the local cache.
+• View session, total, foreground and background time alongside your most used features. Tracking starts with this version. Statistics stay on this PC, grouped by nickname.
+• Game Options now includes Apartment Heists. Edit local mission settings for both characters side by side. Close the game before applying changes.
+• Clean a local game profile manually or enable automatic cleanup. Automatic cleanup is off by default and runs only with Close GTA. Cleanup backs up the original file, then removes records outside the keep list, including both characters’ heist records and unknown settings.
