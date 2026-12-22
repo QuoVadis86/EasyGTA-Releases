@@ -1,0 +1,4 @@
+• The interface font list now reflects your language and installed fonts. Compare the same sample text and numbers in each font before choosing.
+• The default timer no longer shows a delete menu and keeps its custom name after restarting. Use the “…” menu to delete additional timers.
+• Uninstall and Check Update now have icons. The refresh icon spins during a check. Uninstall and the options to delete timers and playlists are highlighted in red.
+• The Chinese label for Hotkey Passthrough has changed. Its behavior is unchanged.
