@@ -1,0 +1,3 @@
+• Turn on Cancel Story Switch to stay in your GTA Online session. When you press a story character key, EasyGTA selects No on the exit prompt. Custom keys work too.
+• If you play in Simplified Chinese, you're ready to go. For other languages, click Learn Prompt, return to GTA Online and press a story character key. Wait half a second at the exit prompt, then press Esc.
+• EasyGTA now saves usage time and feature counts by Rockstar account. Once it recognizes your account, your totals carry over when you change your nickname.
