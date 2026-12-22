@@ -1,0 +1,3 @@
+• Timers automatically add a thin dark or light outline based on the text color. White digits stay visible on white and black digits on black. Your chosen colors and transparent background stay the same.
+• The desktop timer uses anti-aliased vector outlines for smoother digits, names and fractions of a second. You can preview the outline when choosing a font or color.
+• The in-game RTSS overlay also supports contrasting outlines. When multiple timers share limited space, EasyGTA simplifies the outlines to keep the readings and crosshair visible.
