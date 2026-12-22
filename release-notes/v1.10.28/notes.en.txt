@@ -1,0 +1,5 @@
+• Choose from five accent colors independently of light, dark or system appearance.
+• Action results now appear at the top of the window without replacing page instructions or links. Hover over a notification to pause its countdown bar. Move away to resume.
+• Rounded buttons have sharper borders. The About page now uses Bilibili and GitHub icons with tooltips.
+• Added Uninstall under Settings → About. Confirming removes the current executable and local data shared by Full and Lite, and cleans up the driver and session lock managed by EasyGTA. Back up any data you want to keep first.
+• Fixed a packaging issue that could cause discrepancies in the unpacked application.
