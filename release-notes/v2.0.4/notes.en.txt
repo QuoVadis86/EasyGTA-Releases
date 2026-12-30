@@ -1,0 +1,1 @@
+• Fixed a Network Lock startup failure caused by a stale PyDivert temporary driver path. If the driver is stopped and the file is missing, EasyGTA removes the stale service entry and retries automatically.
