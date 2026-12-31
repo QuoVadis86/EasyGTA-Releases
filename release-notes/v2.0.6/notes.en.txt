@@ -1,0 +1,3 @@
+• If ViGEmBus is missing, choose Utilities → Anti-AFK to install version 1.22.0. After you confirm, EasyGTA uses its update proxies, verifies the download, installs silently and tries to connect.
+• Reconnect an existing virtual gamepad or recheck the driver if Windows is still removing it.
+• Uninstalling EasyGTA removes ViGEmBus only if EasyGTA can verify it installed that copy. Save your work first in case a restart is needed.
