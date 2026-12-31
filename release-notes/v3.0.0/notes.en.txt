@@ -1,0 +1,6 @@
+• Make the home page yours. After updating, click “Choose favorites” or star a feature, then drag to reorder. The tray menu follows the same order.
+• In Macros, combine game actions like going unarmed or choosing a weapon. Set the timing for each step and use your own GTA key bindings.
+• Use one shortcut for several plans. Click “···” to share the whole macro or just the current plan.
+• Ignition and Gamepad Turbo have moved to Macros → Built-in macros. After updating, pick your preferred Ignition plan from the four available.
+• Right-click the tray icon to switch plans, control individual timers or pause all shortcuts. Timers and the crosshair keep working while shortcuts are paused.
+• To restart the game with your usual shortcut, go to Game Tools and set Close GTA to “Close and restart”.
