@@ -1,0 +1,3 @@
+• Tabs in Game Options now switch immediately while the underline slides into place.
+• Open the app, data and log folders from Settings → About. Log folder saves the latest entries and selects gta_scripts.log for easy copying.
+• New RTSS installations now default to %ProgramFiles(x86)%\EasyGTA-CS\RTSS. Existing installations continue to work in place.
