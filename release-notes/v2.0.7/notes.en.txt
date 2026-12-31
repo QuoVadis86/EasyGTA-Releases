@@ -1,0 +1,2 @@
+• If Anti-AFK or Frame Limit needs a plugin, click “Install plugin” once. EasyGTA downloads and installs it for you, and you can follow the progress right on the page.
+• Anti-AFK now checks the plugin automatically. If you need to restart your PC, you’ll see a message on the page.
