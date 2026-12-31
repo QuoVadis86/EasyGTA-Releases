@@ -1,0 +1,4 @@
+• Turn on Gamepad Turbo in Utilities. Hold the hotkey to repeatedly tap LB and release to stop. If needed, click Install plugin above it.
+• Open the Data folder in Settings to find your logs. Choose Change to move your settings, sounds and playlists together.
+• Fixed stray characters in the update prompt.
+• EasyGTA Lite is now the only edition. The old full edition’s snack and unarmed shortcuts are gone. Releasing Turbo no longer switches weapons back.
