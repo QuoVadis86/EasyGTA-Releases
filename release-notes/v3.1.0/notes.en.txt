@@ -1,0 +1,6 @@
+• To move from side to side while tapping LB, edit Gamepad Turbo and choose “＋ Parallel” → “＋ Move left and right”. One hotkey can run up to four groups, each at its own pace.
+• Macros now have Start and Finish tabs. Put a weapon switch in Finish to run it once when you release the hotkey.
+• To keep W, A and S held down, choose Toggle loop and add a Press step for each key under Start. Tap the hotkey once to hold them and again to release them.
+• Steer left or right yourself and the movement group pauses while the other group keeps tapping LB. Let go to resume movement.
+• To jump repeatedly, bind Space, choose While held and Macro only, then add a Tap step for Jump. It works while sprinting with Shift too.
+• Ignition and Gamepad Turbo are now in My macros. You can rename them, add descriptions or delete them just like your own macros.
